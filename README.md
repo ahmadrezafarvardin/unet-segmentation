@@ -134,20 +134,3 @@ $$\mathcal{L} = 0.5 \cdot \mathcal{L}_{BCE} + 0.5 \cdot \mathcal{L}_{Dice}$$
   MIDL 2018.
 - Parkhi et al., ["Cats and Dogs"](https://www.robots.ox.ac.uk/~vgg/data/pets/),
   CVPR 2012.
-
-## `.gitignore`
-```
-# Data
-data/
-
-# Checkpoints (too large for git)
-checkpoints/*.pth
-
-# Python
-__pycache__/
-*.pyc
-.ipynb_checkpoints/
-
-# OS
-.DS_Store
-Thumbs.db
